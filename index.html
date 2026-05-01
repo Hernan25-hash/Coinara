@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Coinara | Crypto Exchange</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- SEO -->
+    <meta
+      name="description"
+      content="Coinara - Next generation crypto exchange with fast trading, secure wallets, and real-time market data."
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Coinara Crypto Exchange" />
+    <meta
+      property="og:description"
+      content="Trade crypto with speed, security, and modern UI."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Inter Font (professional fintech font) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Base styling fallback (before React loads) -->
+    <style>
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        font-family: "Inter", system-ui, sans-serif;
+        background: #0b0f17;
+        color: white;
+      }
+
+      /* Neon violet background glow */
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background: radial-gradient(
+          circle at top,
+          rgba(139, 92, 246, 0.25),
+          transparent 60%
+        );
+        pointer-events: none;
+      }
+
+      /* Subtle grid */
+      body::after {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background-image: radial-gradient(
+          rgba(255, 255, 255, 0.05) 1px,
+          transparent 1px
+        );
+        background-size: 24px 24px;
+        opacity: 0.3;
+        pointer-events: none;
+      }
+
+      #root {
+        min-height: 100vh;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
